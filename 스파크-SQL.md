@@ -13,8 +13,9 @@ HiveQL과 다른 하이브 기반 기능을 사용할 수 있는 HiveContext, �
 
 ## 애플리케이션에서 스파크 SQL 사용하기
 ### 스파크 SQL 초기화
+추가적인 import 구문 필요    
 `
-import org.apache.spark.sql.hive.HiveContext
+import org.apache.spark.sql.hive.HiveContext    
 import org.apache.spark.sql.SQLContext
 `
 
