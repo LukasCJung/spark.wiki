@@ -86,9 +86,9 @@ topTweets = hiveCtx.sql(""" select text, retweetCount fromtweets order by retwee
 - 스파크 SQL은 단순히 SQL에 친숙한 사용자들을 위한 것 이상의 기능을 제공하기 위한 컴포넌트
 
 ### 성능 최적화 옵션
-####주의가 필요한 옵션
+#### 주의가 필요한 옵션
 - spark.sql.codegen 
-스파크 SQL이 각 쿼리를 실행 전에 자바 바이트 코드로 컴파일
+스파크 SQL이 각 쿼리를 실행 전에 자바 바이트 코드로 컴파일    
 오래 걸리는 쿼리들이나 반복적인 쿼리들을 상당히 빠르게 실행시키게 해주나 매 쿼리마다 실행하는 컴파일러 때문에 추가적인 부담이 더해짐
 
 
